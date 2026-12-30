@@ -1,0 +1,103 @@
+
+<html>
+<head>
+    <title>Titanic EDA Report</title>
+    <style>
+        body { font-family: Arial; margin: 40px; }
+        h1, h2 { color: #234; }
+        table { border-collapse: collapse; }
+        th, td { padding: 10px; border: 1px solid #ccc; }
+    </style>
+</head>
+
+<body>
+
+<h1>Exploratory Data Analysis Report</h1>
+
+<h2>Dataset Overview</h2>
+<p>Total Records: 418</p>
+<p>Total Columns: 2</p>
+
+<h2>Statistical Summary</h2>
+<table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th></th>
+      <th>PassengerId</th>
+      <th>Survived</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th>count</th>
+      <td>418.000000</td>
+      <td>418.000000</td>
+    </tr>
+    <tr>
+      <th>mean</th>
+      <td>1100.500000</td>
+      <td>0.363636</td>
+    </tr>
+    <tr>
+      <th>std</th>
+      <td>120.810458</td>
+      <td>0.481622</td>
+    </tr>
+    <tr>
+      <th>min</th>
+      <td>892.000000</td>
+      <td>0.000000</td>
+    </tr>
+    <tr>
+      <th>25%</th>
+      <td>996.250000</td>
+      <td>0.000000</td>
+    </tr>
+    <tr>
+      <th>50%</th>
+      <td>1100.500000</td>
+      <td>0.000000</td>
+    </tr>
+    <tr>
+      <th>75%</th>
+      <td>1204.750000</td>
+      <td>1.000000</td>
+    </tr>
+    <tr>
+      <th>max</th>
+      <td>1309.000000</td>
+      <td>1.000000</td>
+    </tr>
+  </tbody>
+</table>
+
+<h2>Missing Values</h2>
+<table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th></th>
+      <th>Missing Values</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th>PassengerId</th>
+      <td>0</td>
+    </tr>
+    <tr>
+      <th>Survived</th>
+      <td>0</td>
+    </tr>
+  </tbody>
+</table>
+
+<h2>Survival Analysis</h2>
+<p>Survived: 152</p>
+<p>Did Not Survive: 266</p>
+<p>Survival Percentage: 36.36%</p>
+
+<h2>Visualizations</h2>
+<img src="../charts/survival_chart.png" width="600">
+
+</body>
+</html>
